@@ -1,2 +1,0 @@
-# Windows launcher
-Install Python 3.10+ from https://www.python.org/downloads/windows/ with Tcl/Tk enabled. Extract the whole archive and double-click Launch Patcher.bat. Choose your exact original V16 FWSC and a new filename. Existing files are never overwritten. No pip dependencies, network access or hardware writes. This candidate was tested on one physical newer FM1 with m-bootloader; actual recovery remains untested. See ../INSTALLATION.md.

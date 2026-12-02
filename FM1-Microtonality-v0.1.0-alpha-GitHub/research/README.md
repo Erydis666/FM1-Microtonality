@@ -1,3 +1,0 @@
-# FM1 V16 Reverse Engineering Compendium
-
-Developer reference, December 2026. Target exact V16 hash documented in FINAL-ARCHITECTURE. Historical notes preserve earlier findings, including superseded designs; do not interpret their proposed code caves, raw sectors or emulator-only experiments as safe hardware procedures. Final architecture and symbols provide a compact index. Evidence levels: physical = reported by project tester on one newer unit; emulator = executed in modeled environment; offline = package/math/code inspection; hypothesis = not established. Addresses V16-specific. No complete proprietary firmware or disassembly bundled. See [licence scope](../LICENSING.md). The historical source archive is not included.
