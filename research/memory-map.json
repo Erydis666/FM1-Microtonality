@@ -1,0 +1,55 @@
+{
+  "target": "V16 exact hash in FINAL-ARCHITECTURE",
+  "physical_flash_bytes": 1048576,
+  "ranges_inclusive_hex": {
+    "boot": [
+      "00000",
+      "03FFF"
+    ],
+    "packaged_application": [
+      "04000",
+      "A8FFF"
+    ],
+    "embedded_module": [
+      "A8100",
+      "A88FF"
+    ],
+    "factory_definitions": [
+      "A8900",
+      "A8CD7"
+    ],
+    "uncertified_gap": [
+      "A9000",
+      "B9FFF"
+    ],
+    "native_vm": [
+      "BA000",
+      "D9FFF"
+    ],
+    "vm_bank_a": [
+      "BA000",
+      "C1FFF"
+    ],
+    "vm_bank_b": [
+      "C2000",
+      "C9FFF"
+    ],
+    "sequencer": [
+      "DA000",
+      "EBFFF"
+    ],
+    "pairing": [
+      "EC000",
+      "ECFFF"
+    ],
+    "user": [
+      "ED000",
+      "FEFFF"
+    ],
+    "unknown": [
+      "FF000",
+      "FFFFF"
+    ]
+  },
+  "caution": "V16 historical observations; not permission to write or evidence of exclusive ownership"
+}

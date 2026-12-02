@@ -1,0 +1,11 @@
+PASS: exact target SHA and CRCs
+PASS: byte-identical archived 7i-G
+PASS: existing output preserved
+PASS: input preserved
+PASS: wrong input rejected
+PASS: corrupt input rejected even with -O
+PASS: already patched rejected
+PASS: verify-only writes nothing
+PASS: corrupt patch rejected
+PASS: optimized Python exact output
+PASS: stock unchanged after all tests

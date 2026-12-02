@@ -1,0 +1,43 @@
+test_absolute (test_flexible.FlexibleTests.test_absolute) ... ok
+test_audio (test_flexible.FlexibleTests.test_audio) ... ok
+test_detach (test_flexible.FlexibleTests.test_detach) ... ok
+test_lengths (test_flexible.FlexibleTests.test_lengths) ... ok
+test_locked (test_flexible.FlexibleTests.test_locked) ... ok
+test_nonascending (test_flexible.FlexibleTests.test_nonascending) ... ok
+test_periods (test_flexible.FlexibleTests.test_periods) ... ok
+test_range (test_flexible.FlexibleTests.test_range) ... ok
+test_all_locked (test_harmonic.HarmonicTests.test_all_locked) ... ok
+test_initial_all (test_harmonic.HarmonicTests.test_initial_all) ... ok
+test_invalid (test_harmonic.HarmonicTests.test_invalid) ... ok
+test_mutation_locks (test_harmonic.HarmonicTests.test_mutation_locks) ... ok
+test_nonascending_duplicates (test_harmonic.HarmonicTests.test_nonascending_duplicates) ... ok
+test_protocol (test_harmonic.HarmonicTests.test_protocol) ... ok
+test_roundtrip (test_harmonic.HarmonicTests.test_roundtrip) ... ok
+test_bad (test_import.Tests.test_bad) ... ok
+test_cli (test_import.Tests.test_cli) ... ok
+test_csv (test_import.Tests.test_csv) ... ok
+test_equal (test_import.Tests.test_equal) ... ok
+test_mapping (test_import.Tests.test_mapping) ... ok
+test_non_octave (test_import.Tests.test_non_octave) ... ok
+test_packet (test_import.Tests.test_packet) ... ok
+test_range (test_import.Tests.test_range) ... ok
+test_ratios (test_import.Tests.test_ratios) ... ok
+test_ref (test_import.Tests.test_ref) ... ok
+test_unmapped (test_import.Tests.test_unmapped) ... ok
+test_arbitrary_period (test_regional.RegionalTests.test_arbitrary_period) ... ok
+test_exact_chords (test_regional.RegionalTests.test_exact_chords) ... ok
+test_invalid (test_regional.RegionalTests.test_invalid) ... ok
+test_outside_unchanged (test_regional.RegionalTests.test_outside_unchanged) ... ok
+test_periodic_locks (test_regional.RegionalTests.test_periodic_locks) ... ok
+test_region_locks (test_regional.RegionalTests.test_region_locks) ... ok
+test_roundtrip (test_regional.RegionalTests.test_roundtrip) ... ok
+test_septimal (test_regional.RegionalTests.test_septimal) ... ok
+test_shared_reference (test_regional.RegionalTests.test_shared_reference) ... ok
+test_template_order (test_regional.RegionalTests.test_template_order) ... ok
+test_save (test_sender.Sender.test_save) ... ok
+test_transfer (test_sender.Sender.test_transfer) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 1.410s
+
+OK
