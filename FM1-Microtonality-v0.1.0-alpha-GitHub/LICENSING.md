@@ -1,0 +1,5 @@
+# Licence scope
+
+The MIT licence in LICENSE applies only to original software authored for this project and to the extent its contributors have rights to grant it. It does not license M-VAVE firmware, stock instruction bytes, third-party material, or the mixed-origin patch manifest (`Patcher/patch.json`) as a whole. Original research prose and tables are offered under CC BY 4.0 to the extent of the contributors' rights; see [research licence](research/LICENSE.md). Existing third-party licences remain applicable.
+
+The patch manifest contains 109 ranges, with 4,013 original bytes and 4,013 replacement bytes, including stock instructions. No complete firmware is distributed. Redistribution rights for mixed-origin patch data have not been independently established. The maintainer has elected to share the patcher and documentation, not the historical firmware source archive. This is not a legal determination or a grant of rights over third-party material. For rights-holder concerns, contact the maintainer through the repository. See [third-party notices](THIRD_PARTY_NOTICES.md).

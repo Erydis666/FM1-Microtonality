@@ -1,0 +1,52 @@
+{
+  "stock_sha256": "d017fb65e70aca97ee29d944470c3515a74581df5c0576bf70de917c7b2b61d5",
+  "target_sha256": "813e18815969bfc8d843ade6410a7b57d99885590b4b5a42847038374e2553ec",
+  "flash_size": 692224,
+  "modified_sectors": [
+    {
+      "address": "0x04000",
+      "changed_bytes": 7
+    },
+    {
+      "address": "0x09000",
+      "changed_bytes": 15
+    },
+    {
+      "address": "0x13000",
+      "changed_bytes": 11
+    },
+    {
+      "address": "0x14000",
+      "changed_bytes": 4
+    },
+    {
+      "address": "0x1B000",
+      "changed_bytes": 10
+    },
+    {
+      "address": "0x24000",
+      "changed_bytes": 7
+    },
+    {
+      "address": "0x29000",
+      "changed_bytes": 4
+    },
+    {
+      "address": "0x48000",
+      "changed_bytes": 3
+    },
+    {
+      "address": "0x95000",
+      "changed_bytes": 946
+    },
+    {
+      "address": "0xA8000",
+      "changed_bytes": 3013
+    }
+  ],
+  "module_physical_range": "0xA8100..0xA88FF",
+  "factory_physical_range": "0xA8900..0xA8CD7",
+  "declared_region_end_exclusive": "0xA8071",
+  "package_end_exclusive": "0xA9000",
+  "status": "OFFLINE ONLY; NOT FLASH AUTHORIZATION"
+}
